@@ -1,0 +1,166 @@
+:root {
+    /* #F8E3E0 (وردي فاتح): خلفية رئيسية - يخلق جو أنثوي وأنيق. */
+    --primary-bg: #F8E3E0;
+
+    /* #E8C5C0 (وردي متوسط): عناصر ثانوية - يضيف عمق دون إرباك. */
+    --secondary-element: #E8C5C0;
+
+    /* #D8A7A0 (وردي داكن): عناصر بارزة - يجذب الانتباه للعناصر المهمة. */
+    --accent-element: #D8A7A0;
+
+    /* #C88980 (وردي محمر): زر "اشتري الآن" - يحفز على الشراء. */
+    --cta-button: #C88980;
+
+    /* #B86B60 (وردي غامق): نص رئيسي - يضمن قراءة واضحة. */
+    --main-text: #B86B60;
+
+    /* #A84D40 (وردي بني): حدود/ظلال - يضيف بعد وفخامة. */
+    --borders-shadows: #A84D40;
+
+    /* #982F20 (بني وردي): عناصر تفاعلية - يعطي إحساسًا بالدفء والثقة. */
+    --interactive: #982F20;
+
+    /* #881100 (أحمر وردي): تنبيهات/عروض - يلفت النظر للعروض الخاصة. */
+    --alerts-offers: #881100;
+
+    /* #F0E0D0 (كريمي فاتح): خلفية بديلة - يوفر تباين لطيف. */
+    --alt-bg: #F0E0D0;
+
+    /* #E0D0C0 (كريمي متوسط): أقسام الصفحة - يفصل بين المحتوى بسلاسة. */
+    --section-bg: #E0D0C0;
+
+    /* #D0C0B0 (كريمي داكن): قوائم التصفح - يعزز التنظيم البصري. */
+    --nav-bg: #D0C0B0;
+
+    /* #C0B0A0 (بيج فاتح): خلفية النصوص - يحسن قابلية القراءة. */
+    --text-bg: #C0B0A0;
+
+    /* #B0A090 (بيج متوسط): عناصر التحكم - يعطي شعورًا بالاستقرار. */
+    --controls: #B0A090;
+
+    /* #A09080 (بيج داكن): عناصر التذييل - يضيف جدية واحترافية. */
+    --footer-elements: #A09080;
+
+    /* #908070 (بيج غامق): خطوط الفصل - يحدد المناطق بوضوح. */
+    --dividers: #908070;
+
+    /* #807060 (بني كستنائي): نصوص ثانوية - يقلل من حدة التباين. */
+    --secondary-text: #807060;
+
+    /* #706050 (بني داكن): خلفية التذييل - يخلق توازن بصري. */
+    --footer-bg: #706050;
+
+    /* #605040 (بني غامق): عناصر التذييل - يضيف لمسة من الرقي. */
+    --footer-accent: #605040;
+
+    /* #504030 (بني عميق): حدود التذييل - يغلق التصميم بقوة. */
+    --footer-borders: #504030;
+
+    /* #403020 (بني أسود): نصوص التذييل - يضمن قراءة واضحة في الخلفيات الداكنة. */
+    --footer-text: #403020;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(180deg, rgba(0, 0, 255, 0.507), pink);
+}
+
+.perfume {
+    width: 100%;
+    height: 20%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    scale: 0.9;
+}
+
+.name {
+    margin: 5px 0px 10px 0px;
+    font-size: medium;
+}
+
+.name span {
+    color: var(--footer-accent);
+    font-weight: bold;
+    font-size: medium;
+}
+
+.info {
+    margin: 10px;
+    color: var(--alt-bg);
+}
+
+.desc {
+    margin-top: 10px;
+    color: var(--footer-text);
+}
+
+.desc {
+    font-size: 14px;
+    margin: 10px;
+}
+
+.price {
+    color: var(--borders-shadows);
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px;
+}
+
+.order {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 0 15px 0;
+    cursor: pointer;
+    background-color: black;
+    width: 40%;
+    border-radius: 10px;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    transition: 200ms;
+}
+
+.order a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 200ms;
+}
+
+.order a:hover {
+    color: var(--secondary-element);
+    scale: 1.04;
+}
+
+.order:hover {
+    color: var(--secondary-element);
+    color: yellow;
+    scale: 1.04;
+}
+
+.social h4 {
+    color: var(--footer-text);
+    margin: 10px;
+}
+
+.social h4 span {
+    color: var(--cta-button);
+    cursor: pointer;
+    transition: 200ms;
+}
+
+.social h4 span:hover {
+    color: black;
+}
+
+footer {
+    background-color: var(--footer-bg);
+}
